@@ -1,20 +1,27 @@
 DOMAIN = "ather"
 CONF_PHONE = "phone"
 CONF_ATHER_TOKEN = "ather_token"
+CONF_ATHER_REFRESH_TOKEN = "ather_refresh_token"
 CONF_SCOOTER_UUID = "scooter_uuid"
 CONF_VIN = "vin"
 CONF_MODEL = "model"
 
 BASE_URL = "https://cerberus.ather.io"
 WS_ENDPOINT = "wss://cerberus.ather.io/api/v1/ws/devices/shadows/onchange"
+REFRESH_URL = "https://cerberus.ather.io/api/v2/req/6h71"
+REFRESH_CLIENT_ID = "ather-mobile-app"
 FIREBASE_API_KEY = "AIzaSyBj-mQpnmYrd6Cnl6M5RzmP2tcsUZEk4ik"
 
 HEADERS_BASE = {
-    "Source": "ATHER_APP/13.2.0",
-    "X-Platform": "Android",
+    "Source": "ATHER_APP/13.7.1",
+    "X-Platform": "android",
     "X-Platform-Version": "14",
     "X-Device-Info": "Google Pixel 8 Pro",
-    "User-Agent": "Ather/13.2.0 android/14 (Google Pixel 8 Pro)",
+    "X-App-Name": "Ather",
+    "X-App-Version": "13.7.1",
+    "X-Android-Package": "com.athermobileapp",
+    "X-Android-Cert": "385607f06926ced3c0630914bc6b78ac2ba99211",
+    "User-Agent": "okhttp/4.12.0",
     "Accept": "application/json",
     "Content-Type": "application/json",
     "Accept-Encoding": "gzip",
